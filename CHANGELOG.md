@@ -1,0 +1,89 @@
+# Anime Mask update log
+
+Newest first. Each entry gives the panel and engine versions, the date they were published, and what changed.
+The panel shows the new entries the first time it opens after an update, and the whole log under
+Settings > Updates > Update Log.
+
+## Panel 2.20 · Engine 1.28 · 2026-12-09
+- Update log: after an update, the panel shows what changed the first time it opens. The whole log is under Settings > Updates > Update Log, and on GitHub as CHANGELOG.md.
+
+## Panel 2.19 · Engine 1.28 · 2026-12-09
+- Follow shot no longer fills scenery back in that the matte had rightly dropped. A character's followed outline can take in things beside them (red ribbons of liquid around Laios); a missing part is now filled only where SAM 3 sees a character on that frame. On your hand-masked Laios shot the match went from 73 % to 91 %.
+- Only characters: a big piece beside a character (over 3 % of the frame) that the matte keeps on only some frames now goes, instead of counting as something they hold. Small held things (a fist coming into frame) and ones kept throughout (a sword) stay.
+- Refine: an undo cut short by a second quick undo is finished properly. Before, the undone correction could stay on the frames after it.
+
+## Panel 2.19 · Engine 1.27 · 2026-11-29
+- Brush: what is left is followed too. When something kept passes in front of something removed (an arm across a character), the cut-off part of the removed thing no longer comes back.
+- Closing Refine Matte the moment it starts getting ready no longer logs an error.
+
+## Panel 2.19 · Engine 1.26 · 2026-11-26
+- Safety pass: the panel only reads its own files when they are plain data, opens debug reports only inside the job's folder, and checks the update repository name. The engine only empties its own temporary frame folders.
+- Release notes go to the updater through a file.
+
+## Panel 2.18 · Engine 1.25 · 2026-11-26
+- Only characters and Follow shot: the matte next to a removed thing now ends at the character's outline (a band of jar lid stayed inside both hands).
+- Brush: the newest stroke wins, so green over red brings it back.
+- Brush: Follow is Whole shot (up to 8 s each way) by default.
+- The panel only offers to clear After Effects' caches (and Undo) when the GPU is well short of room.
+
+## Panel 2.17 · Engine 1.24 · 2026-11-23
+- Updates: check, install and publish new versions from Settings > Updates.
+- Brush: a cut between two shots of similar colours is now seen as a cut.
+- Brush: corrections only change frames on their own side of the first stroke, and undo puts frames back exactly.
+- Brush: several quick Undo Last Stroke presses undo that many strokes.
+- Dashes and dots no longer show as "Â·".
+
+## Panel 2.16 · Engine 1.23 · 2026-11-23
+- Brush is 3-14 times faster: image features are kept for the shot, corrections only redo the frames past them, and frames are written on their own threads.
+
+## Panel 2.15 · Engine 1.22 · 2026-11-23
+- Brush: Refine edge, for soft edges like hair, using the ViTMatte model.
+
+## Panel 2.14 · Engine 1.21 · 2026-11-23
+- Brush: the first stroke shows in about 0.3 s, the preview updates while it is followed, and an orange outline of the cut-out is drawn.
+- Ctrl-drag sets the brush size. Whole character fills gaps inside the outline.
+
+## Panel 2.13 · Engine 1.20 · 2026-11-23
+- Brush: Whole character. Click once on a character to add or remove all of them through the shot.
+- New black and orange layout (panel 2.12): top bar, layer line, Keep and Shot tiles, quality chips, and one button with a time estimate.
+
+## Panel 2.11 · Engine 1.19 · 2026-11-21
+- Only characters keeps a character's whole body solid and confirms what counts as a character.
+
+## Panel 2.11 · Engine 1.17 · 2026-11-20
+- Only characters: keeps only the characters and what they hold, dropping everything else on every frame.
+- Follow shot follows a shot redrawn every frame as one shot.
+
+## Panel 2.10 · Engine 1.16 · 2026-11-20
+- Brush works on shots whose whole picture is redrawn every frame.
+- A press that never became a drag is no longer sent as a stroke, and a stroke painted while the engine is busy waits for it.
+
+## Panel 2.9 · Engine 1.15 · 2026-11-18
+- Jobs take 6-13 % less time: SAM 3 runs beside the three matting models.
+- GPU memory setting: what to do when After Effects holds too much of the card.
+
+## Panel 2.8 · Engine 1.14 · 2026-11-16
+- Follow shot: follows each character and kept piece through the shot and fills frames where the matte lost them.
+
+## Panel 2.7 · Engine 1.13 · 2026-11-15
+- Python closes as soon as a mask is done (Keep Engine Loaded is off by default).
+
+## Panel 2.6 · Engine 1.13 · November 2026
+- Brush tool in Refine Matte: paint to add or remove, and SAM 3 follows the stroke through the shot.
+
+## Panel 2.5 · Engine 1.12 · 2026-11-13
+- Recover lost character brings back each character separately.
+
+## Panel 2.5 · Engine 1.11 · 2026-11-11
+- Still scenery joined to a character who barely moves (shelves, pillows, wagons) is dropped.
+
+## Panel 2.5 · Engine 1.10 · 2026-11-10
+- Character check drops window bars and parked cars, using reach and motion.
+
+## Panel 2.5 · Engine 1.9 · 2026-11-10
+- Recover lost character: brings back a character the models lost on dark or blurred frames.
+
+## Panel 2.4 · Engine 1.8 · 2026-11-10
+- Steady matte: fewer flickering regions from frame to frame.
+
+Versions before these are described in the README.
