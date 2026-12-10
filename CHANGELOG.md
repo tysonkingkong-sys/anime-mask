@@ -4,6 +4,10 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.21 · Engine 1.29 · 2026-12-10
+- Best's three matting models now run as one, so they share their working memory on the GPU: 2.35 GB instead of 3.5 GB. Jobs fit better next to After Effects, run as fast or a little faster, and give the same mattes.
+- The first job after updating joins the models and optimizes them for your GPU once (about 12 minutes). Without the onnx Python package (`pip install onnx`) the three models load separately, as before.
+
 ## Panel 2.20 · Engine 1.28 · 2026-12-09
 - Update log: after an update, the panel shows what changed the first time it opens. The whole log is under Settings > Updates > Update Log, and on GitHub as CHANGELOG.md.
 
