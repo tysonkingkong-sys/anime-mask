@@ -4,6 +4,14 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.24 · Engine 1.32 · 2026-12-11
+- Refine: a Whole character click stays on that character. Before, the follow could slowly take in something beside them (on a Dungeon Meshi shot, the red ribbon next to Laios), and the cut-out drifted. Now each followed frame is checked against the character SAM 3 finds there. On that shot a click on the first frame went from matching a hand-made mask 66 % to 93 %.
+- Refine: clicking the same character again on a later frame fixes it from there, as a Roto Brush correction does. Before, a second click was added on top and the drift stayed.
+- Paint strokes over a Whole character become their own thing, so a held sword or prop you paint in isn't cut away by the check.
+- The check is prepared while you look at the picture after the Brush opens, so a click takes no longer than before.
+- Whole character: hovering shows the outline of the character a click would take, as Object Matte does. It appears once the Brush has prepared that frame.
+- Whole character: drag a box instead of clicking to select what is inside it, such as a held prop or an effect. On a hand holding a glowing orb, a box matched the hand-made mask better (0.89) than a click (0.87) or a paint stroke (0.81).
+
 ## Panel 2.23 · Engine 1.31 · 2026-12-10
 - Refine opens faster: the Brush tool is ready in about 9 s instead of 15. The engine no longer waits while Python checks every installed file on disk (over 40,000) when it loads SAM 3. Mask jobs start about a second sooner.
 
