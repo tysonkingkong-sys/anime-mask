@@ -4,6 +4,9 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.23 · Engine 1.31 · 2026-12-10
+- Refine opens faster: the Brush tool is ready in about 9 s instead of 15. The engine no longer waits while Python checks every installed file on disk (over 40,000) when it loads SAM 3. Mask jobs start about a second sooner.
+
 ## Panel 2.22 · Engine 1.30 · 2026-12-10
 - Refine: a new stroke no longer starts a second AI engine while the first is busy. The panel tells the old stroke to stop and waits for it, also after Refine is closed and opened again. Before, a slow stroke could pile up engines that each loaded the models again (one stroke took over 4 minutes).
 - Refine: a stroke no longer fails with "Access is denied" when the panel reads its progress at the moment the engine updates it.
