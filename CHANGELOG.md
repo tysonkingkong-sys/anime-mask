@@ -4,6 +4,10 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.25 · Engine 1.33 · 2026-12-14
+- Tidy-up: the same mattes as before, with less work behind them. Brush strokes, Whole character clicks and the follow pass skip some repeated work, and Refine no longer searches the whole Windows temp folder each time it opens and closes.
+- Removed code and comments the panel and engine no longer used.
+
 ## Panel 2.24 · Engine 1.32 · 2026-12-11
 - Refine: a Whole character click stays on that character. Before, the follow could slowly take in something beside them (on a Dungeon Meshi shot, the red ribbon next to Laios), and the cut-out drifted. Now each followed frame is checked against the character SAM 3 finds there. On that shot a click on the first frame went from matching a hand-made mask 66 % to 93 %.
 - Refine: clicking the same character again on a later frame fixes it from there, as a Roto Brush correction does. Before, a second click was added on top and the drift stayed.
