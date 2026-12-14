@@ -4,6 +4,9 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.26 · Engine 1.34 · 2026-12-14
+- Refine no longer renders the shot again after Remove Background: the Brush starts from the frames the job already rendered (for jobs up to about 4 GB of frames, around 500 at 1080p). They are deleted when Refine closes, as before.
+
 ## Panel 2.25 · Engine 1.33 · 2026-12-14
 - Tidy-up: the same mattes as before, with less work behind them. Brush strokes, Whole character clicks and the follow pass skip some repeated work, and Refine no longer searches the whole Windows temp folder each time it opens and closes.
 - Removed code and comments the panel and engine no longer used.
