@@ -4,6 +4,11 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.29 · Engine 1.36 · 2026-12-15
+- Only characters no longer empties a close-up that SAM 3 recognises as a character on only some frames. On a Dungeon Meshi shot, an extreme close-up of Laios's eye was cut out of the matte on 33 frames; now something SAM 3 called a character stays when no character is confirmed in that part of the shot. Things it never took for a character, like a fireball, still go.
+- Only characters keeps a big prop a character holds when SAM 3 took it for a character on some frames. Laios's sword blade was cut from most of the same shot; now it stays, and is filled in on frames where the matte had lost it.
+- The job log no longer says shots with no character were left alone when things were removed from them.
+
 ## Panel 2.28 · Engine 1.35 · 2026-12-14
 - Refine Matte's Brush no longer cuts off something thin the character holds in front of a removed thing, like a dagger held across a creature you removed. It used to treat such a piece as a leftover of the removed thing; now a piece in colours the removed thing doesn't have stays. Real leftovers, in the removed thing's own colours, still go.
 
