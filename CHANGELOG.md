@@ -4,6 +4,9 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.28 · Engine 1.35 · 2026-12-14
+- Refine Matte's Brush no longer cuts off something thin the character holds in front of a removed thing, like a dagger held across a creature you removed. It used to treat such a piece as a leftover of the removed thing; now a piece in colours the removed thing doesn't have stays. Real leftovers, in the removed thing's own colours, still go.
+
 ## Panel 2.27 · Engine 1.34 · 2026-12-14
 - Text behind a character: when you duplicate a masked layer and take the matte off one copy, Refine Matte now follows the copy that still cuts out, instead of opening with nothing selected.
 - Remove Background now says when the layer is slowed down with Pixel Motion, Frame Mix, Timewarp or Twixtor. Those made-up in-between frames gave a less exact matte in tests; masking the clip at normal speed in a precomp and slowing the precomp gave a better one.
