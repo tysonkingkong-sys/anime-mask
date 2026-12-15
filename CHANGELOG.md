@@ -4,6 +4,11 @@ Newest first. Each entry gives the panel and engine versions, the date they were
 The panel shows the new entries the first time it opens after an update, and the whole log under
 Settings > Updates > Update Log.
 
+## Panel 2.27 · Engine 1.34 · 2026-12-14
+- Text behind a character: when you duplicate a masked layer and take the matte off one copy, Refine Matte now follows the copy that still cuts out, instead of opening with nothing selected.
+- Remove Background now says when the layer is slowed down with Pixel Motion, Frame Mix, Timewarp or Twixtor. Those made-up in-between frames gave a less exact matte in tests; masking the clip at normal speed in a precomp and slowing the precomp gave a better one.
+- Smoother cut edges on new mattes: Refine Edge now starts at Feather 3 and Contrast 65 instead of 1 and 80, which gave a hard, stair-stepped edge. Faint haze around the character is still cleared. Layers you already masked keep their settings; Reset in Refine Matte uses the new values.
+
 ## Panel 2.26 · Engine 1.34 · 2026-12-14
 - Refine no longer renders the shot again after Remove Background: the Brush starts from the frames the job already rendered (for jobs up to about 4 GB of frames, around 500 at 1080p). They are deleted when Refine closes, as before.
 
